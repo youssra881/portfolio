@@ -1,0 +1,260 @@
+/* ===== Style du portfolio ===== */
+
+/* Toute la page */
+body {
+  margin: 0;
+  background-color: #f5eded;
+  color: black;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Les liens */
+a {
+  color: #7d263d;
+}
+
+/* ===== En-tête et menu ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 15px 8%;
+  background-color: white;
+  border-bottom: 4px solid #7d263d;
+}
+
+.logo {
+  color: #7d263d;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a {
+  margin-left: 5px;
+  padding: 7px 10px;
+  border-radius: 4px;
+  color: #5b2635;
+  text-decoration: none;
+}
+
+/* La page où l'on est + le survol de la souris */
+nav a:hover,
+nav a.actif {
+  background-color: #7d263d;
+  color: white;
+}
+
+/* ===== Contenu de la page ===== */
+main {
+  max-width: 1300px;
+  margin: 40px auto;
+  padding: 0 30px;
+}
+
+h1,
+h2,
+h3 {
+  color: #651d32;
+  font-family: Georgia, serif;
+}
+
+/* Petit texte (dates, sous-titres) */
+.info {
+  color: black;
+  font-size: 14px;
+}
+
+/* ===== Cartes (blocs blancs) ===== */
+.carte {
+  margin-bottom: 20px;
+  padding: 20px;
+  background-color: white;
+  border: 1px solid #e3cfd3;
+  border-radius: 8px;
+}
+
+.carte h2,
+.carte h3 {
+  margin-top: 0;
+}
+
+/* ===== Boutons ===== */
+.bouton {
+  display: inline-block;
+  margin: 5px 5px 5px 0;
+  padding: 10px 18px;
+  background-color: #7d263d;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.bouton:hover {
+  background-color: #551629;
+}
+
+/* ===== Étiquettes (HTML, PHP...) ===== */
+.etiquette {
+  display: inline-block;
+  margin: 3px;
+  padding: 5px 12px;
+  border: 1px solid #e3cfd3;
+  border-radius: 20px;
+}
+
+/* Liste d’outils présentée sans puces */
+.outils {
+  margin: 1em 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* ===== Grilles de contenu ===== */
+.grille {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.grille-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+/* ===== Accueil : CV + objectif ===== */
+.accueil {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.cv-zone {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  width: 250px;
+  flex: 0 0 250px;
+}
+
+.cv-apercu,
+.cv-apercu img {
+  display: block;
+  width: 120px;
+  height: 170px;
+  box-sizing: border-box;
+}
+
+.cv-apercu img {
+  border: 2px solid #e3cfd3;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.cv-zone .bouton {
+  display: flex;
+  width: 120px;
+  height: 170px;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 10px;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.cv-zone .contact-dessine:focus-visible {
+  outline: 3px solid #651d32;
+  outline-offset: 3px;
+}
+
+.icone-enveloppe {
+  width: 40px;
+  height: 32px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.objectif {
+  flex: 1;
+}
+
+.objectif h2 {
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e3cfd3;
+}
+
+.accueil img {
+  width: 120px;
+  border: 2px solid #e3cfd3;
+  border-radius: 8px;
+}
+
+.capture {
+  display: block;
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  margin: 0 auto;
+  box-sizing: border-box;
+  border: 1px solid #e3cfd3;
+}
+
+/* ===== Veille : le résumé s'ouvre au clic ===== */
+details {
+  margin-bottom: 10px;
+}
+
+summary {
+  color: #7d263d;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ===== Pied de page ===== */
+footer {
+  padding: 15px;
+  background-color: white;
+  border-top: 1px solid #e3cfd3;
+  text-align: center;
+}
+
+/* ===== Sur téléphone ===== */
+@media (max-width: 900px) {
+  .grille-3 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .apercus {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .accueil {
+    flex-direction: column;
+  }
+
+  .grille,
+  .grille-3 {
+    grid-template-columns: 1fr;
+  }
+
+  /* Les aperçus restent côte à côte et défilent horizontalement. */
+  .apercus {
+    grid-template-columns: 240px 240px 240px;
+    overflow-x: auto;
+  }
+}
